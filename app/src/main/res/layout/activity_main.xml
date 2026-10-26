@@ -1,0 +1,116 @@
+
+
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/R"
+    android:paddingStart="28dp"
+    android:paddingEnd="28dp"
+    android:layoutDirection="rtl"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/contentLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.498">
+
+        <!-- איור הפילאטיס -->
+        <ImageView
+            android:id="@+id/pilatesImage"
+            android:layout_width="190dp"
+            android:layout_height="145dp"
+            android:layout_marginBottom="8dp"
+            android:contentDescription="איור פילאטיס"
+            android:scaleType="fitCenter"
+            android:src="@drawable/pilates_illustration" />
+
+        <!-- שם האפליקציה -->
+        <TextView
+            android:id="@+id/appName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="cursive"
+            android:gravity="center"
+            android:text="Mind &amp; Motion"
+            android:textColor="#914563"
+            android:textSize="31sp"
+            android:textStyle="italic" />
+
+        <!-- משפט מתחת לשם -->
+        <TextView
+            android:id="@+id/appSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="28dp"
+            android:gravity="center"
+            android:text="Pilates for your lifestyle"
+            android:textColor="#49313E"
+            android:textSize="14sp" />
+
+        <!-- שם משתמש -->
+        <EditText
+            android:id="@+id/usernameInput"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginBottom="12dp"
+            android:autofillHints="username"
+            android:background="@drawable/rounded_input"
+            android:gravity="center_vertical|end"
+            android:hint="שם משתמש"
+            android:inputType="textPersonName"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:singleLine="true"
+            android:textColor="#61364B"
+            android:textColorHint="#987487"
+            android:textSize="15sp" />
+
+        <!-- סיסמה -->
+        <EditText
+            android:id="@+id/passwordInput"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginBottom="24dp"
+            android:autofillHints="password"
+            android:background="@drawable/rounded_input"
+            android:gravity="center_vertical|end"
+            android:hint="סיסמה"
+            android:inputType="textPassword"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:singleLine="true"
+            android:textColor="#61364B"
+            android:textColorHint="#987487"
+            android:textSize="15sp" />
+
+        <!-- כפתור התחברות והרשמה -->
+        <Button
+            android:id="@+id/loginButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:allCaps="false"
+            android:background="@drawable/rounded_button"
+            android:elevation="0dp"
+            android:stateListAnimator="@null"
+            android:text="התחברות / הרשמה"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

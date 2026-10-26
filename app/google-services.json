@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "875667384556",
+    "project_id": "mind11-b1cb9",
+    "storage_bucket": "mind11-b1cb9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:875667384556:android:3c15e8751ba9c45daaddc9",
+        "android_client_info": {
+          "package_name": "com.example.mindmotoin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUeVb-SFY2RnRmek7-ynRE09ScprKpO1o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
