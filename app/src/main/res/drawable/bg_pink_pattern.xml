@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="800dp"
+    android:viewportWidth="360"
+    android:viewportHeight="800">
+
+    <!-- רקע ורוד בייבי -->
+    <path
+        android:fillColor="#F3B2C8"
+        android:pathData="M0,0h360v800h-360z" />
+
+    <!-- שורה 1 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M32,40 A3.5,3.5 0 1,0 32.01,40 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M104,76 A2.5,2.5 0 1,0 104.01,76 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M176,44 A3.5,3.5 0 1,0 176.01,44 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M248,80 A3,3 0 1,0 248.01,80 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M320,46 A3.5,3.5 0 1,0 320.01,46 Z" />
+
+    <!-- שורה 2 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M62,148 A3,3 0 1,0 62.01,148 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M138,184 A3.5,3.5 0 1,0 138.01,184 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M212,152 A2.5,2.5 0 1,0 212.01,152 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M286,188 A3.5,3.5 0 1,0 286.01,188 Z" />
+
+    <!-- שורה 3 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M36,276 A3.5,3.5 0 1,0 36.01,276 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M112,312 A2.5,2.5 0 1,0 112.01,312 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M254,310 A3.5,3.5 0 1,0 254.01,310 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M324,278 A3,3 0 1,0 324.01,278 Z" />
+
+    <!-- שורה 4 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M68,420 A3.5,3.5 0 1,0 68.01,420 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M146,456 A3,3 0 1,0 146.01,456 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M224,424 A3.5,3.5 0 1,0 224.01,424 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M300,460 A2.5,2.5 0 1,0 300.01,460 Z" />
+
+    <!-- שורה 5 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M42,564 A3,3 0 1,0 42.01,564 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M118,598 A3.5,3.5 0 1,0 118.01,598 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M196,568 A3.5,3.5 0 1,0 196.01,568 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M272,602 A3,3 0 1,0 272.01,602 Z" />
+
+    <!-- שורה 6 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M74,705 A3.5,3.5 0 1,0 74.01,705 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M154,738 A2.5,2.5 0 1,0 154.01,738 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M232,708 A3.5,3.5 0 1,0 232.01,708 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M308,742 A3,3 0 1,0 308.01,742 Z" />
+
+</vector>
