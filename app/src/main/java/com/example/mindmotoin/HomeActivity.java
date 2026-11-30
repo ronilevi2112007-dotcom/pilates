@@ -1,5 +1,7 @@
 package com.example.mindmotoin;
 
+// ניהול מסך הבית ומעבר למסך 3 (בחירת אימון) בלחיצה על תכנון אימונים
+import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
 import android.widget.Toast;
@@ -30,8 +32,11 @@ public class HomeActivity extends AppCompatActivity {
         cardProgress.setOnClickListener(v ->
                 Toast.makeText(this, "ההתקדמות שלי", Toast.LENGTH_SHORT).show());
 
-        cardSchedule.setOnClickListener(v ->
-                Toast.makeText(this, "תכנון אימונים", Toast.LENGTH_SHORT).show());
+        // פתיחת מסך 3 (WorkoutSelectionActivity) בלחיצה על "תכנון אימונים"
+        cardSchedule.setOnClickListener(v -> {
+            Intent intent = new Intent(HomeActivity.this, WorkoutSelectionActivity.class);
+            startActivity(intent);
+        });
 
         btnAiCoach.setOnClickListener(v ->
                 Toast.makeText(this, "מאמנת AI אישית", Toast.LENGTH_SHORT).show());
