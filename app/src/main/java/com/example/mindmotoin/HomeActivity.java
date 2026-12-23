@@ -4,6 +4,7 @@ package com.example.mindmotoin;
 import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
+import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
@@ -43,6 +44,12 @@ public class HomeActivity extends AppCompatActivity {
         // תכנון אימונים -> מסך תכנון שבועי נפרד
         cardSchedule.setOnClickListener(v -> {
             Intent intent = new Intent(HomeActivity.this, WeeklyScheduleActivity.class);
+            startActivity(intent);
+        });
+
+        TextView tvNavProfile = findViewById(R.id.tvNavProfile);
+        tvNavProfile.setOnClickListener(v -> {
+            Intent intent = new Intent(HomeActivity.this, ProfileActivity.class);
             startActivity(intent);
         });
 

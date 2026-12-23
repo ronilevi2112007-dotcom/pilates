@@ -316,6 +316,7 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:gravity="center"
+                android:id="@+id/tvNavProfile"
                 android:text="פרופיל"
                 android:textColor="#8C6A73"
                 android:textSize="14sp" />

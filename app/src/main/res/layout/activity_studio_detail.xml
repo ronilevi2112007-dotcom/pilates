@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FCEEF2"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layoutDirection="rtl"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/btnBackStudioDetail"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="חזרה"
+            android:gravity="center"
+            android:text="‹"
+            android:textColor="#5C1632"
+            android:textSize="32sp"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="170dp"
+            android:layout_marginTop="8dp"
+            android:background="#F9DCE5"
+            android:gravity="center"
+            android:text="🧘‍♀️"
+            android:textSize="58sp" />
+
+        <TextView
+            android:id="@+id/tvStudioDetailName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:textColor="#4A2C35"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvStudioDetailLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="#8C6A73"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/tvStudioDetailRating"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="#7B5360"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="שיעורים במקום"
+            android:textColor="#4A2C35"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:lineSpacingExtra="8dp"
+            android:text="פילאטיס מזרן   •   פילאטיס מכשירים   •   שיעור בוקר"
+            android:textColor="#7B5360"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/tvStudioDetailAvailability"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:textColor="#8C6A73"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btnBookStudio"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/pink_button"
+            app:backgroundTint="@null"
+            android:text="הזמנת שיעור"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

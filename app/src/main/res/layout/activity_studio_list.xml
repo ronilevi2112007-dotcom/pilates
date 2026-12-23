@@ -1,31 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#FBF5F7"
+    android:background="#FCEEF2"
     android:layoutDirection="rtl"
     android:orientation="vertical"
     android:padding="20dp">
 
     <TextView
         android:id="@+id/btnBackStudioList"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:padding="6dp"
-        android:text="&lt;"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:gravity="center"
+        android:contentDescription="חזרה"
+        android:text="‹"
         android:textColor="#5C1632"
-        android:textSize="22sp"
-        android:textStyle="bold" />
+        android:textSize="32sp"
+        android:clickable="true"
+        android:focusable="true" />
 
     <TextView
         android:id="@+id/tvStudioHeader"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="6dp"
-        android:text="סטודיואים זמינים"
-        android:textColor="#4A3B40"
-        android:textSize="22sp"
+        android:layout_marginTop="4dp"
+        android:text="סטודיואים קרובים"
+        android:textColor="#4A2C35"
+        android:textSize="24sp"
         android:textStyle="bold" />
 
     <TextView
@@ -33,14 +34,29 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="4dp"
-        android:textColor="#8A7279"
+        android:textColor="#8C6A73"
         android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/inputStudioSearch"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="18dp"
+        android:background="@drawable/edit_text_bg"
+        android:hint="חיפוש לפי שם או עיר"
+        android:inputType="text"
+        android:paddingHorizontal="16dp"
+        android:singleLine="true"
+        android:textColor="#4A2C35"
+        android:textColorHint="#9A8189"
+        android:textSize="15sp" />
 
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_marginTop="16dp"
-        android:layout_weight="1">
+        android:layout_weight="1"
+        android:fillViewport="true">
 
         <LinearLayout
             android:id="@+id/studiosContainer"
